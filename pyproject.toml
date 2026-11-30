@@ -1,0 +1,40 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mhealth-spine"
+version = "0.1.0"
+description = "Pre-operative EMA and Fitbit features with scikit-learn models to predict 1- and 12-month recovery after lumbar spine surgery (Neurosurgery 2024, 2026)."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Ziqi Xu" }]
+keywords = ["mobile health", "EMA", "wearables", "Fitbit", "spine surgery", "scikit-learn", "outcome prediction"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Topic :: Scientific/Engineering :: Medical Science Apps.",
+]
+dependencies = [
+    "numpy>=1.22",
+    "pandas>=1.4",
+    "scipy>=1.8",
+    "scikit-learn>=1.2",
+    "joblib>=1.1",
+]
+
+[project.optional-dependencies]
+examples = ["matplotlib>=3.5", "jupyter"]
+dev = ["pytest>=7", "matplotlib>=3.5", "nbconvert", "ipykernel"]
+
+[project.urls]
+"Paper (1-month, Neurosurgery 2024)" = "https://doi.org/10.1227/neu.0000000000002911"
+"Paper (12-month, Neurosurgery 2026)" = "https://doi.org/10.1227/neu.0000000000004195"
+Homepage = "https://github.com/ziqixu-research/mhealth-spine-recovery"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

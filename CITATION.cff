@@ -1,0 +1,63 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the paper(s) below."
+title: "mhealth-spine: pre-operative mobile health prediction of lumbar spine surgery recovery"
+authors:
+  - family-names: Xu
+    given-names: Ziqi
+repository-code: "https://github.com/ziqixu-research/mhealth-spine-recovery"
+license: MIT
+version: 0.1.0
+preferred-citation:
+  type: article
+  title: "Preoperative Mobile Health Data Improve Predictions of Recovery From Lumbar Spine Surgery"
+  authors:
+    - family-names: Greenberg
+      given-names: Jacob K.
+    - family-names: Frumkin
+      given-names: Madelyn
+    - family-names: Xu
+      given-names: Ziqi
+    - family-names: Zhang
+      given-names: Jingwen
+    - name: "et al."
+  journal: "Neurosurgery"
+  year: 2024
+  doi: "10.1227/neu.0000000000002911"
+  notes: "Greenberg, Frumkin and Xu contributed equally."
+references:
+  - type: article
+    title: "Real-Time Symptom and Wearable Monitoring May Improve Prediction of Postoperative Recovery in Lumbar Spine Surgery Beyond Standard Measures"
+    authors:
+      - family-names: Yakdan
+        given-names: Salim
+      - family-names: Xu
+        given-names: Ziqi
+      - family-names: Zhang
+        given-names: Jingwen
+      - name: "et al."
+    journal: "Neurosurgery"
+    year: 2026
+    doi: "10.1227/neu.0000000000004195"
+    notes: "Yakdan and Xu contributed equally."
+  - type: article
+    title: "Scikit-learn: Machine Learning in Python"
+    authors:
+      - family-names: Pedregosa
+        given-names: Fabian
+      - name: "et al."
+    journal: "Journal of Machine Learning Research"
+    volume: 12
+    start: 2825
+    end: 2830
+    year: 2011
+  - type: article
+    title: "Improvements on Cross-Validation: The .632+ Bootstrap Method"
+    authors:
+      - family-names: Efron
+        given-names: Bradley
+      - family-names: Tibshirani
+        given-names: Robert
+    journal: "Journal of the American Statistical Association"
+    volume: 92
+    issue: 438
+    year: 1997
