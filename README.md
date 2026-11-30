@@ -110,6 +110,9 @@ If you use this code, please cite the paper(s) for the outcome horizon you use:
              Steinmetz, Michael and Ghogawala, Zoher and Kelly, Michael P. and Goodin, Burel R. and
              Piccirillo, Jay F. and Rodebaugh, Thomas L. and Lu, Chenyang and Ray, Wilson Z.},
   journal = {Neurosurgery},
+  volume  = {95},
+  number  = {3},
+  pages   = {617--626},
   year    = {2024},
   doi     = {10.1227/neu.0000000000002911},
   note    = {Greenberg, Frumkin and Xu contributed equally}
